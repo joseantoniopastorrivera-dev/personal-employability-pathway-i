@@ -1,36 +1,46 @@
-# 🧭 Itinerario Personal para la Empleabilidad (IPE / FOL)
+<p align="center">
+  <img src="docs/assets/header.svg" alt="Employability Pathway I: IPE I, 1st year of DAM, work and careers" width="100%">
+</p>
 
-Labor legislation, occupational risk prevention (PRL), career planning, entrepreneurship, and employability coursework for DAM (Desarrollo de Aplicaciones Multiplataforma) / Teoría, casos prácticos, legislación laboral, prevención de riesgos, creación de empresas, fiscalidad y orientación profesional de los módulos de IPE I y IPE II impartidos en el IES Isidra de Guzmán.
+<p align="center"><b>Occupational risk prevention, labour law and career planning for Personal Employability Pathway I (IPE I).</b></p>
 
----
-
-## 🗂️ Estructura del Repositorio
-
-El repositorio está organizado por cursos académicos y sus respectivas evaluaciones:
-
-### 📁 1er-curso/ (IPE I)
-* **`1a-Evaluacion/`**: Introducción al entorno laboral, Prevención de Riesgos Laborales (PRL), seguridad y salud en el trabajo.
-* **`2a-Evaluacion/`**: Relaciones laborales, contratos de trabajo, modalidades contractuales y gestión de nóminas y seguridad social.
-* **`3a-Evaluacion/`**: Orientación profesional, búsqueda activa de empleo, currículum vítae, cartas de presentación y marca personal.
-
-### 📁 2o-Curso/ (IPE II)
-* **`1a-Evaluacion/`**: Creación y puesta en marcha de pequeñas empresas, trámites de constitución y viabilidad del proyecto.
-* **`2a-Evaluacion/`**: Gestión contable y fiscal básica para proyectos tecnológicos, subvenciones y formas jurídicas.
+Theory, case studies and practical work for IPE I, 1st year of DAM (Multiplatform Application Development), IES Isidra de Guzmán. The course book is in `1er-curso/libro-completo-itinerario-personal-para-la-empleabilidad-i.pdf`. The second-year module, IPE II, has its own repository: [`personal-employability-pathway-ii`](https://github.com/joseantoniopastorrivera-dev/personal-employability-pathway-ii).
 
 ---
 
-## 📚 Bloques Temáticos Principales
+## Terms
 
-1. **Salud Laboral y Prevención (PRL)**: Factores de riesgo, daños profesionales y medidas preventivas aplicadas al sector tecnológico.
-2. **Derecho y Relaciones Laborales**: Estatuto de los trabajadores, contratos, nóminas, derechos colectivos y extinción contractual.
-3. **Orientación e Inserción Profesional**: Análisis del mercado laboral IT, estrategias de empleabilidad, entrevistas y portafolios.
-4. **Emprendimiento y Empresa**: Creación de modelos de negocio, gestión de proyectos y obligaciones fiscales para emprendedores.
+| Folder | Topics |
+| --- | --- |
+| `1er-curso/1a-evaluacion/` | The working environment, occupational risk prevention (PRL), and health and safety at work |
+| `1er-curso/2a-evaluacion/` | Employment relations, employment contracts and their types, payroll and social security |
+| `1er-curso/3a-evaluacion/` | Career guidance, active job search, CVs, cover letters and personal branding |
+
+---
+
+## Main topics
+
+| Topic | Coverage |
+| --- | --- |
+| Occupational health and prevention | Risk factors, occupational harm and preventive measures for the technology sector |
+| Labour law | The Workers' Statute, contracts, payslips, collective rights and termination |
+| Career guidance and placement | The IT job market, employability strategies, interviews and portfolios |
 
 ---
 
-## 🛠️ Herramientas y Documentación
-* **Legislación**: Normativa vigente, Estatuto de los Trabajadores y leyes mercantiles aplicadas.
-* **Simulaciones**: Modelos oficiales de contratos, nóminas, planes de empresa y plantillas profesionales.
+## Resources
+
+| Area | Material |
+| --- | --- |
+| Legislation | Current regulations and the Workers' Statute |
+| Simulations | Official models of contracts and payslips, and professional templates |
 
 ---
-&copy; 2025-2026 José Antonio Pastor Rivera | IES Isidra de Guzmán (DAM)
+
+## Maintainer
+
+| | Name | GitHub | Role |
+| --- | --- | --- | --- |
+| <img src="https://github.com/joseantoniopastorrivera-dev.png?size=120" width="60" height="60" alt="José Antonio Pastor Rivera"> | **José Antonio Pastor Rivera** | [@joseantoniopastorrivera-dev](https://github.com/joseantoniopastorrivera-dev) | Student |
+
+&copy; 2025-2026 José Antonio Pastor Rivera, IES Isidra de Guzmán (DAM).
