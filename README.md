@@ -23,7 +23,7 @@ gh repo clone joseantoniopastorrivera-dev/personal-employability-pathway-i
 cd personal-employability-pathway-i
 ```
 
-Open the `.odt` and `.doc` files with LibreOffice or Word, and the `.pdf` files with any PDF reader. The full course book is `1er-curso/libro-completo-itinerario-personal-para-la-empleabilidad-i.pdf`.
+Open the `.odt` and `.doc` files with LibreOffice or Word, and the `.pdf` files with any PDF reader.
 
 ---
 
@@ -40,7 +40,6 @@ Open the `.odt` and `.doc` files with LibreOffice or Word, and the `.pdf` files 
 
 ```text
 1er-curso/
-  libro-completo-itinerario-personal-para-la-empleabilidad-i.pdf
   1a-evaluacion/
     trabajo-1-ev-prl.doc              PRL assignment
     trabajo-primer-trimestre/         PRL assignment PDFs and figures 1-19
