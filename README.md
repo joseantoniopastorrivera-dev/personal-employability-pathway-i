@@ -33,7 +33,7 @@ Open the `.odt` and `.doc` files with LibreOffice or Word, and the `.pdf` files 
 | --- | --- | --- |
 | `1er-curso/1a-evaluacion/` | Occupational risk prevention (PRL) assignment with its figures, class activities, homework tests and exam questions | Prevention starts by identifying the risk |
 | `1er-curso/2a-evaluacion/` | Unit 2 slides on the employment relationship, a sample open-ended employment contract and Christmas homework | The contract sets the rights and duties of both parties |
-| `1er-curso/3a-evaluacion/` | Sector analysis in pairs, a sample CV, a spontaneous application letter, personal branding, unit test answers and the unit 12 summary on digital competence | A job search needs a clear professional profile |
+| `1er-curso/3a-evaluacion/` | Sector analysis in pairs, personal branding, unit test answers and the unit 12 summary on digital competence | A job search needs a clear professional profile |
 
 <details>
 <summary><b>File layout</b></summary>
@@ -54,8 +54,6 @@ Open the `.odt` and `.doc` files with LibreOffice or Word, and the `.pdf` files 
     IPE 1-3.jpeg                      photos of class exercises
   3a-evaluacion/
     actividad-mi-sector*.pdf/.odt     sector analysis
-    curriculum-vitae-ejemplo-japr.*   sample CV
-    carta-de-candidatura-espontanea.* cover letter
     marca-personal.pdf                personal branding
     ipe1-japr.odt                     unit test answers
     u12-ipe1.pdf                      unit 12 summary
