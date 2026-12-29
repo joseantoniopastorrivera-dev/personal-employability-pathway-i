@@ -78,4 +78,4 @@ npx markdownlint-cli2 "**/*.md"
 | --- | --- | --- | --- |
 | <img src="https://github.com/joseantoniopastorrivera-dev.png?size=120" width="60" height="60" alt="José Antonio Pastor Rivera"> | **José Antonio Pastor Rivera** | [@joseantoniopastorrivera-dev](https://github.com/joseantoniopastorrivera-dev) | Creator |
 
-&copy; 2025-2026 José Antonio Pastor Rivera, IES Isidra de Guzmán (DAM).
+&copy; 2025-2026 José Antonio Pastor Rivera, IES Isidra de Guzmán, Alcalá de Henares (DAM).
